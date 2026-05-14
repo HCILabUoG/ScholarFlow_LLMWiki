@@ -1,0 +1,118 @@
+{
+  "knowledge_bases": [
+    {
+      "id": "kb_001",
+      "owner_id": "user_001",
+      "organization_id": "org_001",
+      "title": "AI Research Assistant Knowledge Base",
+      "description": "Public academic research on LLM-supported research workflows.",
+      "research_scope": {
+        "keywords": ["AI research assistant", "literature review automation", "retrieval augmented generation"],
+        "disciplines": ["education", "computer science"],
+        "date_range": "2018-2026",
+        "notes": "Focus on LLM-supported academic research workflows"
+      },
+      "status": "active"
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "ws_theory",
+      "knowledge_base_id": "kb_001",
+      "owner_id": "user_001",
+      "organization_id": "org_001",
+      "type": "theory",
+      "title": "Theory",
+      "description": "Conceptual theories, frameworks, and models.",
+      "status": "active"
+    },
+    {
+      "id": "ws_study",
+      "knowledge_base_id": "kb_001",
+      "owner_id": "user_001",
+      "organization_id": "org_001",
+      "type": "existing_study",
+      "title": "Existing Studies",
+      "description": "Empirical studies, surveys, interviews, and experiments.",
+      "status": "active"
+    },
+    {
+      "id": "ws_method",
+      "knowledge_base_id": "kb_001",
+      "owner_id": "user_001",
+      "organization_id": "org_001",
+      "type": "method",
+      "title": "Methods",
+      "description": "Methods, protocols, analyses, and tooling.",
+      "status": "active"
+    },
+    {
+      "id": "ws_gap",
+      "knowledge_base_id": "kb_001",
+      "owner_id": "user_001",
+      "organization_id": "org_001",
+      "type": "research_gap",
+      "title": "Research Gaps",
+      "description": "Limitations, future work, and research gaps.",
+      "status": "active"
+    },
+    {
+      "id": "ws_frontier",
+      "knowledge_base_id": "kb_001",
+      "owner_id": "user_001",
+      "organization_id": "org_001",
+      "type": "frontier_update",
+      "title": "Frontier Updates",
+      "description": "Recent papers and emerging research directions.",
+      "status": "active"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_001",
+      "owner_id": "user_001",
+      "organization_id": "org_001",
+      "title": "Future Literature Review",
+      "target": "Placeholder project context for later phases.",
+      "project_type": "literature_review",
+      "linked_knowledge_bases": ["kb_001"],
+      "selected_workspaces": ["ws_theory", "ws_study"],
+      "retrieval_scope": {"published_only": true},
+      "status": "active"
+    }
+  ],
+  "papers": [
+    {
+      "id": "paper_saas_001",
+      "knowledge_base_id": "kb_001",
+      "owner_id": "user_001",
+      "organization_id": "org_001",
+      "title": "Large Language Models for Literature Review Automation",
+      "authors": ["A. Researcher", "B. Scholar"],
+      "year": 2025,
+      "venue": "Journal of AI Research Workflows",
+      "doi": "10.0000/example",
+      "url": "https://example.org/paper",
+      "abstract": "This study evaluates a method for using large language models in literature review automation with survey participants.",
+      "keywords": ["large language models", "literature review", "method"],
+      "source_type": "saas",
+      "source_uri": "https://example.org/paper",
+      "raw_text": "Abstract\nThis study evaluates a method for using large language models in literature review automation with survey participants.\nMethods\nWe used surveys and workflow analysis.\nFindings\nThe findings show improved organization and faster retrieval.\nLimitations\nThe study is limited by a small sample.\nFuture Work\nFuture work should evaluate private RAG and stronger evidence verification."
+    }
+  ],
+  "review_decisions": {
+    "default": {
+      "decision": "approved",
+      "status": "approved",
+      "approved": true,
+      "reviewer_id": "user_001"
+    }
+  },
+  "publish_decisions": {
+    "default": {
+      "decision": "approved",
+      "approved": true,
+      "publisher_id": "user_001"
+    }
+  }
+}
